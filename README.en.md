@@ -13,7 +13,6 @@
   * [Adding a New Page](#adding-a-new-page)
   * [API Development Flow](#api-development-flow)
 * [Detailed Structure](#detailed-structure)
-  * [MainLayout](#mainlayout)
   * [Menu](#menu)
   * [Router](#router)
   * [Context](#context)
@@ -138,8 +137,6 @@ PrivateRoute --> src/pages/Login.tsx: if none authenticated
 ---
 
 ## Detailed Structure
-
-### MainLayout
 
 ### Menu
 Linked with `router`, `.env`, and pages. See "Adding a New Page" for details.

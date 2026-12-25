@@ -13,7 +13,6 @@
   * [新增頁面流程](#新增頁面流程)
   * [開發 API 流程](#開發-api-流程)
 * [細部結構](#細部結構)
-  * [MainLayout](#mainlayout)
   * [Menu](#menu)
   * [Router](#router)
   * [Context](#context)
@@ -138,8 +137,6 @@ PrivateRoute --> src/pages/Login.tsx: if none authenticated
 ---
 
 ## 細部結構
-
-### MainLayout
 
 ### Menu
 跟 `router`, `.env` 及頁面連動，詳見「新增頁面流程」
